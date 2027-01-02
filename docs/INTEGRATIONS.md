@@ -1,5 +1,16 @@
 # Integrations
 
-Assess gc-ui, Mesh, Identity (optional sign-ins), Open Sync, Wardveil, GoreeShield; AI/Notify separately; Contacts/Dialer and encrypted backup. Versioned scoped interfaces. None qualified by this library. No network configuration or endpoint defaults.
+None is built yet.
 
-Carrier admission contract: checks default SMS role, permission, active subscription, qualified RCS, fresh conversation-specific encryption evidence, exact dispatch-bound retry/downgrade consent, and refuses uncertain or already submitted delivery. No Android framework, actual dispatch, evidence authentication, durable reservation or user consent UI; all required at adapter boundary.
+| Product | Planned use |
+| --- | --- |
+| GoreeCloud UI | Screens and components of the app |
+| Mesh | Limited access for assistants, only with a yes |
+| Identity | Only for optional functions. Messages work without an account |
+| Open Sync | Settings and states, never a way around the carrier |
+| Wardveil, GoreeShield | Security and privacy checks without message content |
+| Contacts, Dialer | Names, pictures and calling back |
+| Drive | Encrypted backup |
+| GoreeCloud AI, Notify | Optional. Nothing leaves the phone without a yes |
+
+The Android library talks only to Android's telephony and message store. It has no internet permission.

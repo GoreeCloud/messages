@@ -1,0 +1,16 @@
+[package]
+name = "messages-android"
+version = "0.1.0-dev.1"
+edition = "2021"
+rust-version = "1.99"
+license = "Apache-2.0"
+repository = "https://github.com/GoreeCloud/messages"
+publish = false
+description = "Android entry point for the carrier admission rules in messages-core"
+
+[lib]
+name = "messages_android"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+messages-core = { path = "../.." }

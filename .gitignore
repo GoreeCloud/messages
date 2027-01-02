@@ -1,1 +1,6 @@
 /target/
+/android/.gradle/
+/android/build/
+/android/carrier/build/
+/android/.kotlin/
+/android/local.properties
