@@ -3,5 +3,12 @@
 version = 4
 
 [[package]]
+name = "messages-android"
+version = "0.1.0-dev.1"
+dependencies = [
+ "messages-core",
+]
+
+[[package]]
 name = "messages-core"
 version = "0.1.0-dev.1"
